@@ -1,0 +1,7 @@
+../Core/Src/sched.c:13:6:SCH_Init	3
+../Core/Src/sched.c:31:6:SCH_Update	3
+../Core/Src/sched.c:66:15:SCH_Add_Task	2
+../Core/Src/sched.c:95:6:SCH_Dispatch_Tasks	3
+../Core/Src/sched.c:112:15:SCH_Delete_Task	2
+../Core/Src/sched.c:127:6:SCH_Go_To_Sleep	1
+../Core/Src/sched.c:132:6:SCH_Report_Status	1
